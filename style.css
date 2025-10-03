@@ -1,0 +1,49 @@
+body {
+    font-family: 'Poppins', sans-serif;
+    background: #f8f9fa;
+  }
+  
+  /* Hero Section */
+  .hero {
+    background: linear-gradient(135deg, #4cafef, #007bff);
+    color: white;
+    height: 250px;
+    animation: fadeIn 2s ease-in-out;
+  }
+  
+  /* Animate Header Title */
+  .animate-title {
+    animation: slideIn 1.5s ease-in-out;
+  }
+  
+  /* Form Styling */
+  .form-box {
+    transition: transform 0.3s ease, box-shadow 0.3s ease;
+  }
+  
+  .form-box:hover {
+    transform: scale(1.02);
+    box-shadow: 0 8px 20px rgba(0,0,0,0.2);
+  }
+  
+  /* Button Animation */
+  button {
+    transition: background 0.3s ease, transform 0.2s ease;
+  }
+  
+  button:hover {
+    transform: scale(1.05);
+    background: linear-gradient(135deg, #007bff, #4cafef);
+  }
+  
+  /* Animations */
+  @keyframes slideIn {
+    from { transform: translateY(-50px); opacity: 0; }
+    to { transform: translateY(0); opacity: 1; }
+  }
+  
+  @keyframes fadeIn {
+    from { opacity: 0; }
+    to { opacity: 1; }
+  }
+  
